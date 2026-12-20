@@ -476,32 +476,32 @@
     },
     {
       "codigo": "NATARG-176406",
-      "precio_lista_web": 18100.0,
-      "precio_promo_web": 13575.0,
+      "precio_lista_web": null,
+      "precio_promo_web": null,
       "url": "https://www.naturacosmeticos.com.ar/p/esencia-para-el-cabello-tododia-cereza-y-avellana-60-ml/NATARG-176406?position=80&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-205935",
-      "precio_lista_web": 22400.0,
-      "precio_promo_web": 22400.0,
+      "precio_lista_web": null,
+      "precio_promo_web": null,
       "url": "https://www.naturacosmeticos.com.ar/p/crema-desodorante-nutritiva-para-el-cuerpo-tododia-fresa-y-vainilla-dorada-400-ml/NATARG-205935?position=81&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-150225",
-      "precio_lista_web": 7300.0,
-      "precio_promo_web": 7300.0,
+      "precio_lista_web": null,
+      "precio_promo_web": null,
       "url": "https://www.naturacosmeticos.com.ar/p/desodorante-antitranspirante-roll-on-clasico-homem-75-ml/NATARG-150225?position=82&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-186435",
-      "precio_lista_web": 34200.0,
-      "precio_promo_web": 34200.0,
+      "precio_lista_web": null,
+      "precio_promo_web": null,
       "url": "https://www.naturacosmeticos.com.ar/p/protector-solar-facial-piel-mixta-a-oleosa-fps-70-natura-solar-50-ml/NATARG-186435?position=83&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-80967",
-      "precio_lista_web": 15500.0,
-      "precio_promo_web": 9300.0,
+      "precio_lista_web": null,
+      "precio_promo_web": null,
       "url": "https://www.naturacosmeticos.com.ar/p/crema-hidratante-para-las-manos-ekos-maracuya-75-g/NATARG-80967?position=84&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
@@ -3272,14 +3272,14 @@
     },
     {
       "codigo": "NATARG-105717",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
+      "precio_lista_web": 22300.0,
+      "precio_promo_web": 22300.0,
       "url": "https://www.naturacosmeticos.com.ar/p/pincel-pro-cejas/NATARG-105717?position=552&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-75239",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
+      "precio_lista_web": 52000.0,
+      "precio_promo_web": 52000.0,
       "url": "https://www.naturacosmeticos.com.ar/p/rubor-intense-me-una/NATARG-75239?position=553&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
@@ -3398,20 +3398,20 @@
     },
     {
       "codigo": "NATARG-181515",
-      "precio_lista_web": 41600.0,
-      "precio_promo_web": 24960.0,
+      "precio_lista_web": null,
+      "precio_promo_web": null,
       "url": "https://www.naturacosmeticos.com.ar/p/base-stick-fps-50-una-12-g/NATARG-181515?position=573&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-4960",
-      "precio_lista_web": 17400.0,
-      "precio_promo_web": 8700.0,
+      "precio_lista_web": null,
+      "precio_promo_web": null,
       "url": "https://www.naturacosmeticos.com.ar/p/labial-color-vermelho-hidra-fps-8-faces/NATARG-4960?position=574&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-245750",
-      "precio_lista_web": 38900.0,
-      "precio_promo_web": 38900.0,
+      "precio_lista_web": null,
+      "precio_promo_web": null,
       "url": "https://www.naturacosmeticos.com.ar/p/kit-repuestos-tododia-nutricion-completo/NATARG-245750?position=575&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
@@ -7291,6 +7291,6 @@
       "url": "https://www.naturacosmeticos.com.ar/p/repuesto-base-fluida-hd/NATARG-00043?position=1223&listTitle=category+page+list+showcase+-+todos+productos"
     }
   ],
-  "fecha_generado": "2026-12-19T19:44:58.985601-03:00",
+  "fecha_generado": "2026-12-19T22:38:43.259740-03:00",
   "total": 1215
 }
