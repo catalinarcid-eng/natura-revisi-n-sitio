@@ -482,14 +482,14 @@
     },
     {
       "codigo": "NATARG-206232",
-      "precio_lista_web": 17000.0,
-      "precio_promo_web": 17000.0,
+      "precio_lista_web": null,
+      "precio_promo_web": null,
       "url": "https://www.naturacosmeticos.com.ar/p/repuesto-crema-corporal-nutricion-radiante-tododia-pera-y-flor-de-loto-400-ml/NATARG-206232?position=81&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-97269",
-      "precio_lista_web": 15500.0,
-      "precio_promo_web": 12400.0,
+      "precio_lista_web": null,
+      "precio_promo_web": null,
       "url": "https://www.naturacosmeticos.com.ar/p/crema-hidratante-para-manos-ekos-acai-75-g/NATARG-97269?position=82&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
@@ -3260,80 +3260,80 @@
     },
     {
       "codigo": "NATARG-148159",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
+      "precio_lista_web": 23300.0,
+      "precio_promo_web": 23300.0,
       "url": "https://www.naturacosmeticos.com.ar/p/ampolla-restauracion-antiamarillamiento-cabellos-rubios-o-con-canas-4-unidades-de-20-ml-cu/NATARG-148159?position=549&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-75242",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
+      "precio_lista_web": 52000.0,
+      "precio_promo_web": 52000.0,
       "url": "https://www.naturacosmeticos.com.ar/p/rubor-intense-me-una/NATARG-75242?position=550&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-191620",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
+      "precio_lista_web": 52000.0,
+      "precio_promo_web": 36400.0,
       "url": "https://www.naturacosmeticos.com.ar/p/base-liquida-hd-una-30-ml/NATARG-191620?position=551&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-139961",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
+      "precio_lista_web": 20700.0,
+      "precio_promo_web": 10350.0,
       "url": "https://www.naturacosmeticos.com.ar/p/jabon-liquido-iluminador-humor-meu-primero-75-ml/NATARG-139961?position=552&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-00045",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
+      "precio_lista_web": 36500.0,
+      "precio_promo_web": 36500.0,
       "url": "https://www.naturacosmeticos.com.ar/p/repuesto-rubor-intense-me/NATARG-00045?position=553&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-128757",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
+      "precio_lista_web": 21900.0,
+      "precio_promo_web": 21900.0,
       "url": "https://www.naturacosmeticos.com.ar/p/colonia-corre-corre-nature-100-ml/NATARG-128757?position=554&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-148411",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
+      "precio_lista_web": 14200.0,
+      "precio_promo_web": 14200.0,
       "url": "https://www.naturacosmeticos.com.ar/p/acondicionador-hidratante-cabellos-rizados-300ml/NATARG-148411?position=555&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-69198",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
+      "precio_lista_web": 51100.0,
+      "precio_promo_web": 51100.0,
       "url": "https://www.naturacosmeticos.com.ar/p/sr-n-clasico-eau-de-toilette-100-ml/NATARG-69198?position=556&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-205946",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
+      "precio_lista_web": 22600.0,
+      "precio_promo_web": 22600.0,
       "url": "https://www.naturacosmeticos.com.ar/p/repuesto-crema-desodorante-hidratante-para-el-cuerpo-ekos-cupuacu-400-ml/NATARG-205946?position=557&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-147445",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
+      "precio_lista_web": 11600.0,
+      "precio_promo_web": 11600.0,
       "url": "https://www.naturacosmeticos.com.ar/p/repuesto-acondicionador-leve-antioleosidad-300ml/NATARG-147445?position=558&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-147446",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
+      "precio_lista_web": 14200.0,
+      "precio_promo_web": 14200.0,
       "url": "https://www.naturacosmeticos.com.ar/p/acondicionador-protector-cabellos-con-danos-leves-lumina-300ml/NATARG-147446?position=559&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-226604",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
+      "precio_lista_web": 41600.0,
+      "precio_promo_web": 41600.0,
       "url": "https://www.naturacosmeticos.com.ar/p/kit-repuestos-lumina-cabellos-lisos-o-alisados/NATARG-226604?position=561&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-134588",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
+      "precio_lista_web": 21600.0,
+      "precio_promo_web": 21600.0,
       "url": "https://www.naturacosmeticos.com.ar/p/repuesto-agua-micelar-desmaquillante-suave-chronos-derma-150-ml/NATARG-134588?position=562&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
@@ -3392,74 +3392,74 @@
     },
     {
       "codigo": "NATARG-173602",
-      "precio_lista_web": 36400.0,
-      "precio_promo_web": 36400.0,
+      "precio_lista_web": null,
+      "precio_promo_web": null,
       "url": "https://www.naturacosmeticos.com.ar/p/repuesto-base-liquida-hd-una-30-ml/NATARG-173602?position=572&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-00091",
-      "precio_lista_web": 30700.0,
-      "precio_promo_web": 30700.0,
+      "precio_lista_web": null,
+      "precio_promo_web": null,
       "url": "https://www.naturacosmeticos.com.ar/p/labial-ultra-care-24-horas-una-8ml/NATARG-00091?position=573&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-148471",
-      "precio_lista_web": 30700.0,
-      "precio_promo_web": 15350.0,
+      "precio_lista_web": null,
+      "precio_promo_web": null,
       "url": "https://www.naturacosmeticos.com.ar/p/labial-ultra-care-24-horas-una-7ml/NATARG-148471?position=574&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-110185",
-      "precio_lista_web": 62300.0,
-      "precio_promo_web": 62300.0,
+      "precio_lista_web": null,
+      "precio_promo_web": null,
       "url": "https://www.naturacosmeticos.com.ar/p/base-serum-nude-me-30ml/NATARG-110185?position=575&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-00049",
-      "precio_lista_web": 17900.0,
-      "precio_promo_web": 17900.0,
+      "precio_lista_web": null,
+      "precio_promo_web": null,
       "url": "https://www.naturacosmeticos.com.ar/p/sombra-trio/NATARG-00049?position=576&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-89503",
-      "precio_lista_web": 17900.0,
-      "precio_promo_web": 17900.0,
+      "precio_lista_web": null,
+      "precio_promo_web": null,
       "url": "https://www.naturacosmeticos.com.ar/p/sombra-trio-naranja-chaos/NATARG-89503?position=577&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-148410",
-      "precio_lista_web": 18900.0,
-      "precio_promo_web": 15120.0,
+      "precio_lista_web": null,
+      "precio_promo_web": null,
       "url": "https://www.naturacosmeticos.com.ar/p/mascara-de-blindaje-cabellos-opacos-o-con-coloracion-lumina-220ml/NATARG-148410?position=578&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-191634",
-      "precio_lista_web": 52000.0,
-      "precio_promo_web": 36400.0,
+      "precio_lista_web": null,
+      "precio_promo_web": null,
       "url": "https://www.naturacosmeticos.com.ar/p/base-liquida-hd-una-30-ml/NATARG-191634?position=579&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-191617",
-      "precio_lista_web": 52000.0,
-      "precio_promo_web": 36400.0,
+      "precio_lista_web": null,
+      "precio_promo_web": null,
       "url": "https://www.naturacosmeticos.com.ar/p/base-liquida-hd-una-30-ml/NATARG-191617?position=580&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-15822",
-      "precio_lista_web": 17400.0,
-      "precio_promo_web": 17400.0,
+      "precio_lista_web": null,
+      "precio_promo_web": null,
       "url": "https://www.naturacosmeticos.com.ar/p/esmaltes-3d-gel/NATARG-15822?position=581&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-135037",
-      "precio_lista_web": 41700.0,
-      "precio_promo_web": 41700.0,
+      "precio_lista_web": null,
+      "precio_promo_web": null,
       "url": "https://www.naturacosmeticos.com.ar/p/repuesto-esencia-de-tratamiento-revitalizacion-y-luminosidad-chronos-100-ml/NATARG-135037?position=582&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-92603",
-      "precio_lista_web": 28600.0,
-      "precio_promo_web": 14300.0,
+      "precio_lista_web": null,
+      "precio_promo_web": null,
       "url": "https://www.naturacosmeticos.com.ar/p/labial-gloss-una-15-fps-8ml/NATARG-92603?position=583&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
@@ -4141,16 +4141,16 @@
       "url": "https://www.naturacosmeticos.com.ar/p/repuesto-base-liquida-hd-una-30-ml/NATARG-173597?position=696&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
-      "codigo": "NATARG-106136",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/repuesto-sombra-mostaza-matte-2g/NATARG-106136?position=697&listTitle=category+page+list+showcase+-+todos+productos"
-    },
-    {
       "codigo": "NATARG-173595",
       "precio_lista_web": null,
       "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/repuesto-base-liquida-hd-una-30-ml/NATARG-173595?position=698&listTitle=category+page+list+showcase+-+todos+productos"
+      "url": "https://www.naturacosmeticos.com.ar/p/repuesto-base-liquida-hd-una-30-ml/NATARG-173595?position=697&listTitle=category+page+list+showcase+-+todos+productos"
+    },
+    {
+      "codigo": "NATARG-106136",
+      "precio_lista_web": null,
+      "precio_promo_web": null,
+      "url": "https://www.naturacosmeticos.com.ar/p/repuesto-sombra-mostaza-matte-2g/NATARG-106136?position=698&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-173598",
@@ -4177,16 +4177,16 @@
       "url": "https://www.naturacosmeticos.com.ar/p/desodorante-antitranspirante-roll-on-kaiak-femenino-75-ml/NATARG-189391?position=702&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
-      "codigo": "NATARG-105716",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/pincel-pro-ojos-precision/NATARG-105716?position=703&listTitle=category+page+list+showcase+-+todos+productos"
-    },
-    {
       "codigo": "NATARG-127762",
       "precio_lista_web": null,
       "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/base-matte-powder-multifuncional-20-g/NATARG-127762?position=704&listTitle=category+page+list+showcase+-+todos+productos"
+      "url": "https://www.naturacosmeticos.com.ar/p/base-matte-powder-multifuncional-20-g/NATARG-127762?position=703&listTitle=category+page+list+showcase+-+todos+productos"
+    },
+    {
+      "codigo": "NATARG-105716",
+      "precio_lista_web": null,
+      "precio_promo_web": null,
+      "url": "https://www.naturacosmeticos.com.ar/p/pincel-pro-ojos-precision/NATARG-105716?position=704&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-217745",
@@ -4399,16 +4399,16 @@
       "url": "https://www.naturacosmeticos.com.ar/p/base-liquida-hd-una-30-ml/NATARG-191637?position=739&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
-      "codigo": "NATARG-148475",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/labial-ultra-care-24-horas-una-7ml/NATARG-148475?position=740&listTitle=category+page+list+showcase+-+todos+productos"
-    },
-    {
       "codigo": "NATARG-110189",
       "precio_lista_web": null,
       "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/base-serum-nude-me-30ml/NATARG-110189?position=741&listTitle=category+page+list+showcase+-+todos+productos"
+      "url": "https://www.naturacosmeticos.com.ar/p/base-serum-nude-me-30ml/NATARG-110189?position=740&listTitle=category+page+list+showcase+-+todos+productos"
+    },
+    {
+      "codigo": "NATARG-148475",
+      "precio_lista_web": null,
+      "precio_promo_web": null,
+      "url": "https://www.naturacosmeticos.com.ar/p/labial-ultra-care-24-horas-una-7ml/NATARG-148475?position=741&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-193846",
@@ -4573,16 +4573,16 @@
       "url": "https://www.naturacosmeticos.com.ar/p/base-liquida-faces-checkmatte-25-ml/NATARG-166344?position=770&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
-      "codigo": "NATARG-184264",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/necessaire-portacosmeticos-creer-para-ver/NATARG-184264?position=771&listTitle=category+page+list+showcase+-+todos+productos"
-    },
-    {
       "codigo": "NATARG-160264",
       "precio_lista_web": null,
       "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/shower-gel-4-en-1-homem-200-g/NATARG-160264?position=772&listTitle=category+page+list+showcase+-+todos+productos"
+      "url": "https://www.naturacosmeticos.com.ar/p/shower-gel-4-en-1-homem-200-g/NATARG-160264?position=771&listTitle=category+page+list+showcase+-+todos+productos"
+    },
+    {
+      "codigo": "NATARG-184264",
+      "precio_lista_web": null,
+      "precio_promo_web": null,
+      "url": "https://www.naturacosmeticos.com.ar/p/necessaire-portacosmeticos-creer-para-ver/NATARG-184264?position=772&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-221277",
@@ -4675,16 +4675,16 @@
       "url": "https://www.naturacosmeticos.com.ar/p/sombra-trio-pretty-in-pink/NATARG-89502?position=787&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
-      "codigo": "NATARG-204785",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/crema-exfoliante-para-glueteos-ekos-cupuacu-190-g/NATARG-204785?position=788&listTitle=category+page+list+showcase+-+todos+productos"
-    },
-    {
       "codigo": "NATARG-205322",
       "precio_lista_web": null,
       "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/blush-liquido-radiance-una-5-ml/NATARG-205322?position=789&listTitle=category+page+list+showcase+-+todos+productos"
+      "url": "https://www.naturacosmeticos.com.ar/p/blush-liquido-radiance-una-5-ml/NATARG-205322?position=788&listTitle=category+page+list+showcase+-+todos+productos"
+    },
+    {
+      "codigo": "NATARG-204785",
+      "precio_lista_web": null,
+      "precio_promo_web": null,
+      "url": "https://www.naturacosmeticos.com.ar/p/crema-exfoliante-para-glueteos-ekos-cupuacu-190-g/NATARG-204785?position=789&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-92525",
@@ -4747,16 +4747,16 @@
       "url": "https://www.naturacosmeticos.com.ar/p/base-tint-extremo-confort-fps-40-12f-30-ml/NATARG-135024?position=799&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
-      "codigo": "NATARG-177729",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/sombra-retractil-para-ojos-faces-12-g/NATARG-177729?position=800&listTitle=category+page+list+showcase+-+todos+productos"
-    },
-    {
       "codigo": "NATARG-191618",
       "precio_lista_web": null,
       "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/base-liquida-hd-una-30-ml/NATARG-191618?position=801&listTitle=category+page+list+showcase+-+todos+productos"
+      "url": "https://www.naturacosmeticos.com.ar/p/base-liquida-hd-una-30-ml/NATARG-191618?position=800&listTitle=category+page+list+showcase+-+todos+productos"
+    },
+    {
+      "codigo": "NATARG-177729",
+      "precio_lista_web": null,
+      "precio_promo_web": null,
+      "url": "https://www.naturacosmeticos.com.ar/p/sombra-retractil-para-ojos-faces-12-g/NATARG-177729?position=801&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-139270",
@@ -5755,16 +5755,16 @@
       "url": "https://www.naturacosmeticos.com.ar/p/serum-labial-incoloro-una-18-g/NATARG-106294?position=967&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
-      "codigo": "NATARG-108138",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/base-matte-29n-medio-claro-30-ml-una/NATARG-108138?position=968&listTitle=category+page+list+showcase+-+todos+productos"
-    },
-    {
       "codigo": "NATARG-108144",
       "precio_lista_web": null,
       "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/base-matte-32c-medio-oscuro-30-ml-una/NATARG-108144?position=969&listTitle=category+page+list+showcase+-+todos+productos"
+      "url": "https://www.naturacosmeticos.com.ar/p/base-matte-32c-medio-oscuro-30-ml-una/NATARG-108144?position=968&listTitle=category+page+list+showcase+-+todos+productos"
+    },
+    {
+      "codigo": "NATARG-108138",
+      "precio_lista_web": null,
+      "precio_promo_web": null,
+      "url": "https://www.naturacosmeticos.com.ar/p/base-matte-29n-medio-claro-30-ml-una/NATARG-108138?position=969&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-108133",
@@ -6001,16 +6001,16 @@
       "url": "https://www.naturacosmeticos.com.ar/p/esmalte-faces-6-ml/NATARG-178160?position=1008&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
-      "codigo": "NATARG-8848",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/polvo-compacto-mate-faces/NATARG-8848?position=1009&listTitle=category+page+list+showcase+-+todos+productos"
-    },
-    {
       "codigo": "NATARG-178162",
       "precio_lista_web": null,
       "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/esmalte-faces-6-ml/NATARG-178162?position=1010&listTitle=category+page+list+showcase+-+todos+productos"
+      "url": "https://www.naturacosmeticos.com.ar/p/esmalte-faces-6-ml/NATARG-178162?position=1009&listTitle=category+page+list+showcase+-+todos+productos"
+    },
+    {
+      "codigo": "NATARG-8848",
+      "precio_lista_web": null,
+      "precio_promo_web": null,
+      "url": "https://www.naturacosmeticos.com.ar/p/polvo-compacto-mate-faces/NATARG-8848?position=1010&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-242465",
@@ -6019,16 +6019,16 @@
       "url": "https://www.naturacosmeticos.com.ar/p/set-botellas-de-viaje-creer-para-ver/NATARG-242465?position=1011&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
-      "codigo": "NATARG-238905",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/kit-matero-creer-para-ver/NATARG-238905?position=1012&listTitle=category+page+list+showcase+-+todos+productos"
-    },
-    {
       "codigo": "NATARG-104876",
       "precio_lista_web": null,
       "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/repuesto-base-fluida-hd-una-30ml/NATARG-104876?position=1013&listTitle=category+page+list+showcase+-+todos+productos"
+      "url": "https://www.naturacosmeticos.com.ar/p/repuesto-base-fluida-hd-una-30ml/NATARG-104876?position=1012&listTitle=category+page+list+showcase+-+todos+productos"
+    },
+    {
+      "codigo": "NATARG-238905",
+      "precio_lista_web": null,
+      "precio_promo_web": null,
+      "url": "https://www.naturacosmeticos.com.ar/p/kit-matero-creer-para-ver/NATARG-238905?position=1013&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-131456",
@@ -6235,16 +6235,16 @@
       "url": "https://www.naturacosmeticos.com.ar/p/corrector-check-mate-10-g/NATARG-116690?position=1047&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
-      "codigo": "NATARG-103151",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/hidratante-corporal-post-sol-120-ml/NATARG-103151?position=1048&listTitle=category+page+list+showcase+-+todos+productos"
-    },
-    {
       "codigo": "NATARG-150085",
       "precio_lista_web": null,
       "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/yerbera-creer-para-ver/NATARG-150085?position=1049&listTitle=category+page+list+showcase+-+todos+productos"
+      "url": "https://www.naturacosmeticos.com.ar/p/yerbera-creer-para-ver/NATARG-150085?position=1048&listTitle=category+page+list+showcase+-+todos+productos"
+    },
+    {
+      "codigo": "NATARG-103151",
+      "precio_lista_web": null,
+      "precio_promo_web": null,
+      "url": "https://www.naturacosmeticos.com.ar/p/hidratante-corporal-post-sol-120-ml/NATARG-103151?position=1049&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-174598",
@@ -6481,16 +6481,16 @@
       "url": "https://www.naturacosmeticos.com.ar/p/sombra-liquida-fix-metalizada-una-4-g/NATARG-137967?position=1088&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
-      "codigo": "NATARG-106542",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/esmalte-faces-6ml/NATARG-106542?position=1089&listTitle=category+page+list+showcase+-+todos+productos"
-    },
-    {
       "codigo": "NATARG-116193",
       "precio_lista_web": null,
       "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/labial-multimix-cremoso-faces-35-g/NATARG-116193?position=1090&listTitle=category+page+list+showcase+-+todos+productos"
+      "url": "https://www.naturacosmeticos.com.ar/p/labial-multimix-cremoso-faces-35-g/NATARG-116193?position=1089&listTitle=category+page+list+showcase+-+todos+productos"
+    },
+    {
+      "codigo": "NATARG-106542",
+      "precio_lista_web": null,
+      "precio_promo_web": null,
+      "url": "https://www.naturacosmeticos.com.ar/p/esmalte-faces-6ml/NATARG-106542?position=1090&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-74058",
@@ -6583,16 +6583,16 @@
       "url": "https://www.naturacosmeticos.com.ar/p/polvo-compacto-faces-castano-20-repuesto/NATARG-12175?position=1105&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
-      "codigo": "NATARG-214621",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/kit-crema-nutritiva-tododia-nuez-pecan-y-cacao-y-respuesto-de-400-ml/NATARG-214621?position=1106&listTitle=category+page+list+showcase+-+todos+productos"
-    },
-    {
       "codigo": "NATARG-178156",
       "precio_lista_web": null,
       "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/labial-liquido-mate-de-larga-duracion-faces-55-ml/NATARG-178156?position=1107&listTitle=category+page+list+showcase+-+todos+productos"
+      "url": "https://www.naturacosmeticos.com.ar/p/labial-liquido-mate-de-larga-duracion-faces-55-ml/NATARG-178156?position=1106&listTitle=category+page+list+showcase+-+todos+productos"
+    },
+    {
+      "codigo": "NATARG-214621",
+      "precio_lista_web": null,
+      "precio_promo_web": null,
+      "url": "https://www.naturacosmeticos.com.ar/p/kit-crema-nutritiva-tododia-nuez-pecan-y-cacao-y-respuesto-de-400-ml/NATARG-214621?position=1107&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-108135",
@@ -6745,16 +6745,16 @@
       "url": "https://www.naturacosmeticos.com.ar/p/jabon-liquido-iluminador-kriska-flores-125-ml/NATARG-170804?position=1132&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
-      "codigo": "NATARG-163224",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/esmalte-glitter-faces-6-ml/NATARG-163224?position=1133&listTitle=category+page+list+showcase+-+todos+productos"
-    },
-    {
       "codigo": "NATARG-107132",
       "precio_lista_web": null,
       "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/corrector-cushion-nude-me/NATARG-107132?position=1134&listTitle=category+page+list+showcase+-+todos+productos"
+      "url": "https://www.naturacosmeticos.com.ar/p/corrector-cushion-nude-me/NATARG-107132?position=1133&listTitle=category+page+list+showcase+-+todos+productos"
+    },
+    {
+      "codigo": "NATARG-163224",
+      "precio_lista_web": null,
+      "precio_promo_web": null,
+      "url": "https://www.naturacosmeticos.com.ar/p/esmalte-glitter-faces-6-ml/NATARG-163224?position=1134&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-00055",
@@ -6799,22 +6799,22 @@
       "url": "https://www.naturacosmeticos.com.ar/p/base-matte-40c-oscuro-30-ml-una/NATARG-108153?position=1141&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
-      "codigo": "NATARG-172414",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/labial-liquido-super-brillo-faces-39-ml/NATARG-172414?position=1142&listTitle=category+page+list+showcase+-+todos+productos"
-    },
-    {
       "codigo": "NATARG-178158",
       "precio_lista_web": null,
       "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/lapiz-labial-y-corporal-faces-12-g/NATARG-178158?position=1143&listTitle=category+page+list+showcase+-+todos+productos"
+      "url": "https://www.naturacosmeticos.com.ar/p/lapiz-labial-y-corporal-faces-12-g/NATARG-178158?position=1142&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-221273",
       "precio_lista_web": null,
       "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/set-libreria-creer-para-ver/NATARG-221273?position=1144&listTitle=category+page+list+showcase+-+todos+productos"
+      "url": "https://www.naturacosmeticos.com.ar/p/set-libreria-creer-para-ver/NATARG-221273?position=1143&listTitle=category+page+list+showcase+-+todos+productos"
+    },
+    {
+      "codigo": "NATARG-172414",
+      "precio_lista_web": null,
+      "precio_promo_web": null,
+      "url": "https://www.naturacosmeticos.com.ar/p/labial-liquido-super-brillo-faces-39-ml/NATARG-172414?position=1144&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-104877",
@@ -6841,16 +6841,16 @@
       "url": "https://www.naturacosmeticos.com.ar/p/biome-accesorio-bioresina/NATARG-118042?position=1148&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
-      "codigo": "NATARG-111424",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/labial-liquido-mate-larga-duracion-faces-55-ml/NATARG-111424?position=1149&listTitle=category+page+list+showcase+-+todos+productos"
-    },
-    {
       "codigo": "NATARG-73214",
       "precio_lista_web": null,
       "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/fluido-de-masajes-ekos-andiroba-100-g/NATARG-73214?position=1150&listTitle=category+page+list+showcase+-+todos+productos"
+      "url": "https://www.naturacosmeticos.com.ar/p/fluido-de-masajes-ekos-andiroba-100-g/NATARG-73214?position=1149&listTitle=category+page+list+showcase+-+todos+productos"
+    },
+    {
+      "codigo": "NATARG-111424",
+      "precio_lista_web": null,
+      "precio_promo_web": null,
+      "url": "https://www.naturacosmeticos.com.ar/p/labial-liquido-mate-larga-duracion-faces-55-ml/NATARG-111424?position=1150&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-242474",
@@ -7069,16 +7069,16 @@
       "url": "https://www.naturacosmeticos.com.ar/p/base-serum-nude-me-30ml/NATARG-110195?position=1186&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
-      "codigo": "NATARG-172413",
-      "precio_lista_web": null,
-      "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/labial-liquido-super-brillo-faces-35-g/NATARG-172413?position=1187&listTitle=category+page+list+showcase+-+todos+productos"
-    },
-    {
       "codigo": "NATARG-133346",
       "precio_lista_web": null,
       "precio_promo_web": null,
-      "url": "https://www.naturacosmeticos.com.ar/p/hidratante-corporal-humor-beijo-de-humor-100-ml/NATARG-133346?position=1188&listTitle=category+page+list+showcase+-+todos+productos"
+      "url": "https://www.naturacosmeticos.com.ar/p/hidratante-corporal-humor-beijo-de-humor-100-ml/NATARG-133346?position=1187&listTitle=category+page+list+showcase+-+todos+productos"
+    },
+    {
+      "codigo": "NATARG-172413",
+      "precio_lista_web": null,
+      "precio_promo_web": null,
+      "url": "https://www.naturacosmeticos.com.ar/p/labial-liquido-super-brillo-faces-35-g/NATARG-172413?position=1188&listTitle=category+page+list+showcase+-+todos+productos"
     },
     {
       "codigo": "NATARG-16461",
@@ -7315,6 +7315,6 @@
       "url": "https://www.naturacosmeticos.com.ar/p/repuesto-base-fluida-hd/NATARG-00043?position=1227&listTitle=category+page+list+showcase+-+todos+productos"
     }
   ],
-  "fecha_generado": "2027-01-01T18:17:58.013555-03:00",
+  "fecha_generado": "2027-01-02T00:45:40.275317-03:00",
   "total": 1219
 }
